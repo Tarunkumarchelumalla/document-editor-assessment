@@ -49,7 +49,7 @@ What was left out, and why, is in [ARCHITECTURE.md](ARCHITECTURE.md).
 
 You need:
 
-- [Node.js](https://nodejs.org) 22.12 or later (built with version 24)
+- [Node.js](https://nodejs.org) 24 (recommended), or 22.13 or later in the 22 series
 - A free [Supabase](https://supabase.com) account
 - Optional: a [Cloudflare](https://dash.cloudflare.com) account with R2 turned on, to keep original uploads
 
@@ -133,7 +133,7 @@ npm start
 1. **Write:** choose the Alice demo button, then **New document**. Give it a title, add a heading, some bold text and a list. Wait for **Saved**, then refresh. Everything is still there.
 2. **Import:** go back to **Documents** and import `samples/sample.docx`. There are `.md` and `.txt` samples too.
 3. **Share:** open a document, choose **Share**, enter `bob@example.com` and pick **View only**.
-4. **Open as Bob:** in a private window, sign in as Bob. The document is under **Shared with me**, and he can read but not edit it.
+4. **Open as Bob:** in a private window, sign in as Bob. The document is under **Shared with me**, and Bob can read but not edit it.
 5. **See who is here:** with both windows on the same document, each person sees the other's initials with a green ring.
 6. **Comment:** as Bob, open the comments panel, select some text and comment. Alice sees it without refreshing and can reply or resolve it.
 7. **Change access:** as Alice, change Bob to **Can edit**. Bob is told right away, and can edit after reloading.
