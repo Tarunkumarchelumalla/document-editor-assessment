@@ -6,6 +6,8 @@ There is nothing to install. On the login page, choose the **Alice** or **Bob** 
 
 **Source code:** https://github.com/Tarunkumarchelumalla/document-editor-assessment
 
+**All materials:** [Google Drive folder](https://drive.google.com/drive/folders/1BVYdWE4e37U76AUyrlioAbZ7PaD_92hm)
+
 **Watch the one-minute demo:** [video on Google Drive](https://drive.google.com/file/d/1qYqXWE5p9d9YPrupkxijKIDw88-UB6-V/view)
 
 [![One-minute demo: writing, importing, sharing and commenting as two people](demo/folio-demo.gif)](https://drive.google.com/file/d/1qYqXWE5p9d9YPrupkxijKIDw88-UB6-V/view)
@@ -16,7 +18,7 @@ There is nothing to install. On the login page, choose the **Alice** or **Bob** 
 |---|---|
 | Live app | https://document-editor-assessment.vercel.app |
 | Walkthrough video | Link in [`VIDEO_URL.txt`](VIDEO_URL.txt) |
-| Source code | [GitHub](https://github.com/Tarunkumarchelumalla/document-editor-assessment), or this folder |
+| Source code | [GitHub](https://github.com/Tarunkumarchelumalla/document-editor-assessment), or `source-code.zip` in the [Drive folder](https://drive.google.com/drive/folders/1BVYdWE4e37U76AUyrlioAbZ7PaD_92hm) |
 | Setup and run instructions | [`README.md`](README.md) |
 | Architecture note | [`ARCHITECTURE.md`](ARCHITECTURE.md) |
 | AI workflow note | [`AI_WORKFLOW.md`](AI_WORKFLOW.md) |
