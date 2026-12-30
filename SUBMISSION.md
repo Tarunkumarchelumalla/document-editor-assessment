@@ -1,15 +1,29 @@
 # Submission
 
+**Test it live:** https://document-editor-assessment.vercel.app
+
+There is nothing to install. On the login page, choose the **Alice** or **Bob** demo button.
+
+**Source code:** https://github.com/Tarunkumarchelumalla/document-editor-assessment
+
+**Watch the one-minute demo:** [video on Google Drive](https://drive.google.com/file/d/1qYqXWE5p9d9YPrupkxijKIDw88-UB6-V/view)
+
+[![One-minute demo: writing, importing, sharing and commenting as two people](demo/folio-demo.gif)](https://drive.google.com/file/d/1qYqXWE5p9d9YPrupkxijKIDw88-UB6-V/view)
+
+## What is included
+
 | Item | Where |
 |---|---|
-| Live app | TODO: add URL |
-| Walkthrough video | `VIDEO_URL.txt` |
-| Source code | This folder |
-| Setup and run instructions | `README.md` |
-| Architecture note | `ARCHITECTURE.md` |
-| AI workflow note | `AI_WORKFLOW.md` |
-| Sample files to import | `samples/` |
-| Screenshots | `screenshots/` |
+| Live app | https://document-editor-assessment.vercel.app |
+| Walkthrough video | Link in [`VIDEO_URL.txt`](VIDEO_URL.txt) |
+| Source code | [GitHub](https://github.com/Tarunkumarchelumalla/document-editor-assessment), or this folder |
+| Setup and run instructions | [`README.md`](README.md) |
+| Architecture note | [`ARCHITECTURE.md`](ARCHITECTURE.md) |
+| AI workflow note | [`AI_WORKFLOW.md`](AI_WORKFLOW.md) |
+| Automated tests | [`tests/`](tests) |
+| Sample files to import | [`samples/`](samples) |
+| One-minute product demo | [Google Drive](https://drive.google.com/file/d/1qYqXWE5p9d9YPrupkxijKIDw88-UB6-V/view), also in `demo/` as video and GIF |
+| Screenshots | [`screenshots/`](screenshots) |
 
 ## Test accounts
 
@@ -20,7 +34,7 @@ You can also create your own account.
 
 ## Suggested review path
 
-1. On the login page, choose the **Alice** demo button. Then create a document, format it, and refresh.
+1. Open the [live app](https://document-editor-assessment.vercel.app). On the login page, choose the **Alice** demo button. Then create a document, format it, and refresh.
 2. Import `samples/sample.docx`.
 3. Share it with Bob as **View only**.
 4. In a private window, sign in as Bob and open it under **Shared with me**.

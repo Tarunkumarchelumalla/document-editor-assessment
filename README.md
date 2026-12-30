@@ -4,6 +4,12 @@ A small document editor. Write rich text in the browser, import files, share doc
 
 **Stack:** Next.js (pages and API in one server, TypeScript), Supabase (Postgres, login and live updates), Cloudflare R2 (original uploads), Vercel (hosting).
 
+## Demo
+
+![One-minute demo: writing, importing, sharing and commenting as two people](demo/folio-demo.gif)
+
+A sharper version is [on Google Drive](https://drive.google.com/file/d/1qYqXWE5p9d9YPrupkxijKIDw88-UB6-V/view) and in [demo/folio-demo.mp4](demo/folio-demo.mp4). It was recorded in the real app with two signed-in accounts, and is slightly sped up. It has captions and no sound.
+
 **Contents**
 
 - [Quickest way to try it](#quickest-way-to-try-it)
@@ -19,7 +25,7 @@ A small document editor. Write rich text in the browser, import files, share doc
 
 ## Quickest way to try it
 
-Open the live app (the link is in [SUBMISSION.md](SUBMISSION.md)). There is nothing to install. The login page has a one-click button for each demo account:
+Open the live app: **https://document-editor-assessment.vercel.app** (nothing to install). The login page has a one-click button for each demo account:
 
 | Email | Password |
 |---|---|
@@ -53,13 +59,15 @@ You need:
 - A free [Supabase](https://supabase.com) account
 - Optional: a [Cloudflare](https://dash.cloudflare.com) account with R2 turned on, to keep original uploads
 
-Run every command from the project folder, the one that contains `package.json`.
-
-### 1. Install
+### 1. Get the code and install
 
 ```
+git clone https://github.com/Tarunkumarchelumalla/document-editor-assessment.git
+cd document-editor-assessment
 npm install
 ```
+
+Run every later command from this folder. If you downloaded the source instead, open the folder that contains `package.json` and run `npm install`.
 
 ### 2. Create the database
 
@@ -170,7 +178,7 @@ npx vercel login
 npm run deploy
 ```
 
-This creates or updates a Vercel project named `folio-docs`, copies the Supabase and R2 settings, and deploys. It never sends `SUPABASE_SERVICE_ROLE_KEY`. Vercel prints the live URL at the end. Then check it:
+This creates or updates a Vercel project named `folio-docs` (change the name in `scripts/deploy.mjs` to use another), copies the Supabase and R2 settings, and deploys. It never sends `SUPABASE_SERVICE_ROLE_KEY`. Vercel prints the live URL at the end. Then check it:
 
 ```
 npm run check:live -- https://your-app.vercel.app
@@ -209,6 +217,7 @@ npm run check:live -- https://your-app.vercel.app
 | `tests/` | Automated tests |
 | `scripts/` | Demo accounts, live checks and deploy |
 | `samples/` | Files to try importing |
+| `demo/` | One-minute product demo, as video and GIF |
 | `screenshots/` | What the app looks like |
 
 More detail: [architecture note](ARCHITECTURE.md), [AI workflow note](AI_WORKFLOW.md), [submission checklist](SUBMISSION.md).
