@@ -1,0 +1,41 @@
+{
+  "name": "document-editor",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "seed": "node --env-file=.env.local scripts/seed.mjs",
+    "check:live": "node --env-file=.env.local scripts/check-live.mjs",
+    "deploy": "node --env-file=.env.local scripts/deploy.mjs"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.121.0",
+    "@tiptap/core": "^3.35.3",
+    "@tiptap/html": "^3.35.3",
+    "@tiptap/pm": "^3.35.3",
+    "@tiptap/react": "^3.35.3",
+    "@tiptap/starter-kit": "^3.35.3",
+    "aws4fetch": "^1.0.20",
+    "happy-dom": "^21.0.4",
+    "mammoth": "^1.13.1",
+    "marked": "^18.4.5",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "jszip": "^3.10.2",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}
